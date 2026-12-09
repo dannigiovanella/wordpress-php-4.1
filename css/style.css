@@ -213,8 +213,8 @@ Startsida
 ========================================= */
 /*Hero-sektionen på startsidan*/
 .hero {
-    background-image:linear-gradient(rgba(16, 13, 28, 0.65), rgba(16, 13, 28, 0.65)),
-    url("../images/general/butiken.jpg");
+    background-image: linear-gradient(rgba(16, 13, 28, 0.65), rgba(16, 13, 28, 0.65)),
+        url("../images/general/butiken.jpg");
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
@@ -613,4 +613,113 @@ Nyheter
     border: none;
     cursor: pointer;
     font-size: 1rem;
+}
+
+
+/* =========================================
+Responsiv design
+========================================= */
+
+/* Anpassningar för  tablet och mindre skärmar */
+@media (max-width: 768px) {
+
+    /*HEADER OCH NAV*/
+    /*Staplar logotyp och navigering (GÖR GÄRNA HAMBURGER SEN*/
+    .site-header {
+        flex-direction: column;
+        gap: 1.5rem;
+    }
+
+    /*Minskar avståndet mellan länkarna*/
+    .site-nav ul {
+        gap: 1.2rem;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    /*HERO*/
+    /* Anpassar hero-sektionen */
+    .hero {
+        padding: 4rem 2rem;
+    }
+
+    .hero h1 {
+        font-size: 2.3rem;
+    }
+
+    .hero p {
+        font-size: 1.1rem;
+    }
+
+    /*PRODUKTKORT*/
+    .product-list {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    /*NYHETER*/
+    .news-list {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    /*OM OSS*/
+    .about-story {
+        flex-direction: column;
+    }
+
+    .about-story img {
+        width: 100%;
+    }
+
+    .staff-list {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    /*KONTAKT OCH FORMULÄR*/
+    .contact-section {
+        grid-template-columns: 1fr;
+    }
+
+    .contact-form button {
+        width: 100%;
+    }
+}
+
+
+/*Anpassningar för mindre mobilskärmar*/
+@media (max-width: 480px) {
+
+    /*HERO*/
+
+    .hero {
+        padding: 3rem 1rem;
+    }
+
+    .hero h1 {
+        font-size: 1.8rem;
+    }
+
+    .hero p {
+        font-size: 1rem;
+    }
+
+    /*PRODUKTKORT*/
+    .product-list {
+        grid-template-columns: 1fr;
+    }
+
+    /*NYHETER*/
+    .news-list {
+        grid-template-columns: 1fr;
+    }
+
+    /*OM OSS*/
+    .staff-list {
+        grid-template-columns: 1fr;
+    }
+
+    /*KONTAKT OCH FORMULÄR*/
+    .contact-info,
+    .contact-form-container {
+        padding: 1.2rem;
+    }
 }
