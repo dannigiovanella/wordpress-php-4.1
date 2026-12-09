@@ -183,3 +183,182 @@ Footer
 .site-footer a:hover {
     color: var(--color-pink);
 }
+
+
+
+/* =========================================
+Huvudinnehållets grundlayout
+========================================= */
+
+/*Bestämmer huvudinnehållets bredd och placering*/
+.site-main {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 3rem 0;
+}
+.site-main section {
+    margin-bottom: 4rem;
+}
+
+
+
+/* =========================================
+Startsida
+========================================= */
+/*Hero-sektionen på startsidan*/
+.hero {
+    background-color: var(--color-surface);
+    padding: 5rem 3rem;
+    margin-bottom: 4rem;
+    text-align: center;
+    border: 1px solid var(--color-purple);
+    border-radius: 12px;
+}
+.hero h1 {
+    font-size: 3rem;
+    color: var(--color-text);
+    margin-bottom: 1rem;
+}
+
+.hero p {
+    font-size: 1.2rem;
+    max-width: 650px;
+    margin: 0 auto 2rem;
+}
+
+
+/*Introduktionssektion på startsidan*/
+.intro-section {
+    max-width: 850px;
+    margin: 0 auto 4rem;
+    text-align: center;
+}
+
+/*Rubriken i introduktionssektionen*/
+.intro-section h2 {
+    color: var(--color-purple);
+    margin-bottom: 1rem;
+}
+
+/*Texten i introduktionssektionen*/
+.intro-section p {
+    margin-bottom: 1.5rem;
+}
+
+
+
+/* =========================================
+Produktkort
+========================================= */
+
+/*Produktsektionen på startsidan*/
+.featured-products {
+    margin-bottom: 4rem;
+}
+
+/*Rubriker i produktsektionen*/
+.featured-products h2,
+.product-category h2 {
+    color: var(--color-purple);
+    margin-bottom: 1rem;
+}
+
+.featured-products > p {
+    margin-bottom: 2rem;
+}
+
+/*Layout för produktkorten*/
+.product-list {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 2rem;
+    margin-bottom: 2rem;
+}
+
+/*Utseende för varje produktkort*/
+.product-card {
+    background-color: var(--color-surface);
+    border: 1px solid #49345F;
+    border-radius: 10px;
+    padding: 1.5rem;
+}
+
+/*Bilder i produktkorten*/
+.product-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 6px;
+    margin-bottom: 1rem;
+}
+
+/*Produktnamn*/
+.product-card h3 {
+    color: var(--color-text);
+    margin-bottom: 0.5rem;
+}
+
+
+/* =========================================
+Nyheter
+========================================= */
+
+/*Nyhetssektionen på startsidan*/
+.latest-news {
+    margin-bottom: 4rem;
+}
+
+/*Rubrik för nyhetssektionen*/
+.latest-news h2 {
+    color: var(--color-purple);
+    margin-bottom: 1.5rem;
+}
+
+/*Layout för nyhetskorten*/
+.news-list {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 2rem;
+    margin-bottom: 2rem;
+}
+
+/*Utseende för varje nyhetskort*/
+.news-card {
+    background-color: var(--color-surface);
+    border: 1px solid #49345F;
+    border-radius: 10px;
+    padding: 1.5rem;
+}
+
+/*Bilder*/
+.news-card img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 6px;
+    margin-bottom: 1rem;
+}
+
+/*Datum*/
+.news-date {
+    color: var(--color-cyan);
+    font-size: 0.9rem;
+}
+
+/*Rubriker*/
+.news-card h3 {
+    color: var(--color-text);
+    margin-bottom: 0.5rem;
+}
+
+/*Länkar i nyhetskorten*/
+.news-card a {
+    color: var(--color-cyan);
+    font-weight: bold;
+}
+
+/*Hovereffekt*/
+.news-card a:hover {
+    color: var(--color-pink);
+}
