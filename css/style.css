@@ -45,7 +45,11 @@ h2 {
 /*Brödtext*/
 p {
     color: var(--color-text-secondary);
+    max-width: 65ch;
+    margin-left: auto;
+    margin-right: auto;
 }
+
 
 /*Bilder. Blir inte bredare än sin container*/
 img {
@@ -197,6 +201,7 @@ Huvudinnehållets grundlayout
     margin: 0 auto;
     padding: 3rem 0;
 }
+
 .site-main section {
     margin-bottom: 4rem;
 }
@@ -215,6 +220,7 @@ Startsida
     border: 1px solid var(--color-purple);
     border-radius: 12px;
 }
+
 .hero h1 {
     font-size: 3rem;
     color: var(--color-text);
@@ -264,7 +270,7 @@ Produktkort
     margin-bottom: 1rem;
 }
 
-.featured-products > p {
+.featured-products>p {
     margin-bottom: 2rem;
 }
 
@@ -429,4 +435,84 @@ Nyheter
 
 .news-article p {
     margin-bottom: 1rem;
+}
+
+
+
+/* ===================================
+   Om oss - Sida
+========================================= */
+
+
+/*Sektion om företaget*/
+.about-story {
+    display: flex;
+    align-items: center;
+    gap: 2rem;
+    margin-bottom: 3rem;
+}
+
+/*Textdelen av about-story*/
+.about-content {
+    flex: 1;
+}
+
+/*Bild i about-story*/
+.about-story img {
+    width: 45%;
+    max-height: 350px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+/*Rubriker*/
+.about-content h2,
+.about-concept h2,
+.staff-section h2 {
+    color: var(--color-purple);
+    margin-bottom: 1rem;
+}
+
+/*Företagskonceptet*/
+.about-concept {
+    margin-bottom: 3rem;
+}
+
+/*Grid för personallista*/
+.staff-list {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 2rem;
+    margin-top: 2rem;
+}
+
+/*Cards för personal*/
+.staff-card {
+    background-color: var(--color-surface);
+    border: 1px solid #49345F;
+    border-radius: 10px;
+    padding: 1.5rem;
+    text-align: center;
+}
+
+/*Bilder på personalen*/
+.staff-card img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 6px;
+    margin-bottom: 1rem;
+}
+
+/*Namn på personalen*/
+.staff-card h3 {
+    color: var(--color-text);
+    margin-bottom: 0.5rem;
+}
+
+/*Personalens roll*/
+.staff-role {
+    color: var(--color-cyan);
+    font-size: 0.9rem;
+    font-weight: bold;
 }
