@@ -362,3 +362,25 @@ Nyheter
 .news-card a:hover {
     color: var(--color-pink);
 }
+
+
+
+/* ================================
+   Undersidor
+=============================== */
+
+/*Grundläggande utseende för sidornas intro*/
+.page-intro {
+    text-align: center;
+    max-width: 800px;
+    margin: 0 auto 3rem;
+}
+
+.page-intro h1 {
+    color: var(--color-purple);
+    margin-bottom: 1rem;
+}
+
+.page-intro p {
+    font-size: 1.1rem;
+}
