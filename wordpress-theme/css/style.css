@@ -1,7 +1,725 @@
-/*
-Theme Name: Retroverse
-Author: Daniela Giovanella
-Description: Ett eget WordPress-tema för Retroverse, en retroinspirerad spelbutik.
-Version: 1.0
-Text Domain: retroverse
-*/
+/* =========================================
+Grundinställningar och färger
+========================================= */
+
+/*Webbplatsens färgpalett*/
+:root {
+    --color-background: #100D1C;
+    --color-surface: #211633;
+    --color-purple: #A855F7;
+    --color-pink: #EC4899;
+    --color-cyan: #22D3EE;
+    --color-text: #F4F0FA;
+    --color-text-secondary: #B8B0C7;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+/*Standardinställningar för webbplatsen*/
+body {
+    margin: 0;
+    background-color: var(--color-background);
+    color: var(--color-text);
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.6;
+}
+
+/*Rubrikstyling */
+h1,
+h2,
+h3 {
+    line-height: 1.2;
+    margin-top: 0;
+}
+
+h1 {
+    font-size: 2.8rem;
+}
+
+h2 {
+    font-size: 2rem;
+}
+
+/*Brödtext*/
+p {
+    color: var(--color-text-secondary);
+    max-width: 65ch;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+
+/*Bilder. Blir inte bredare än sin container*/
+img {
+    max-width: 100%;
+    display: block;
+}
+
+/*Länkstyling */
+a {
+    color: var(--color-cyan);
+    text-decoration: none;
+}
+
+/*Hover över länk*/
+a:hover {
+    color: var(--color-pink);
+}
+
+/* =========================================
+Knappar och textlänkar
+========================================= */
+
+/*Gemensam styling för knappar*/
+.button {
+    display: inline-block;
+    padding: 0.8rem 1.5rem;
+    background-color: var(--color-purple);
+    color: var(--color-text);
+    border-radius: 6px;
+    font-weight: bold;
+    transition: background-color 0.2s ease;
+}
+
+/*Hovereffekt för knappar */
+.button:hover {
+    background-color: var(--color-pink);
+    color: var(--color-text);
+}
+
+/*Länkar*/
+.text-link {
+    color: var(--color-cyan);
+    font-weight: bold;
+}
+
+/*Hover över länk*/
+.text-link:hover {
+    color: var(--color-pink);
+}
+
+
+
+/* =========================================
+Header och navigering
+========================================= */
+
+/*Headerrns grundläggande styling*/
+.site-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1.5rem 5%;
+    background-color: var(--color-surface);
+    border-bottom: 1px solid var(--color-purple);
+}
+
+/*Webbplatsens logo*/
+.site-logo {
+    color: var(--color-pink);
+    font-size: 1.8rem;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+/*Hovereffekt över logo*/
+.site-logo:hover {
+    color: var(--color-cyan);
+}
+
+/*Tar bort listan standardutseende i nav*/
+.site-nav ul {
+    display: flex;
+    gap: 2rem;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+/*Navmenyns  länkar*/
+.site-nav a {
+    color: var(--color-text);
+    font-weight: bold;
+    transition: color 0.2s ease;
+}
+
+/*Hovereffekt på länkar i meny*/
+.site-nav a:hover {
+    color: var(--color-pink);
+}
+
+/*Active sido-markering*/
+.site-nav a.active {
+    color: var(--color-cyan);
+}
+
+
+
+/* =========================================
+Footer
+========================================= */
+
+/*Footerns grundläggande stylng*/
+.site-footer {
+    background-color: var(--color-surface);
+    border-top: 1px solid var(--color-purple);
+    padding: 2rem 5%;
+    margin-top: 4rem;
+    text-align: center;
+}
+
+/*Texten i footern*/
+.site-footer p {
+    margin: 0;
+    font-size: 0.9rem;
+}
+
+/*Länkar i footer*/
+.site-footer a {
+    color: var(--color-cyan);
+    font-weight: bold;
+    transition: color 0.2s ease;
+}
+
+/*Hovereffekt på länkar i footer*/
+.site-footer a:hover {
+    color: var(--color-pink);
+}
+
+
+
+/* =========================================
+Huvudinnehållets grundlayout
+========================================= */
+
+/*Bestämmer huvudinnehållets bredd och placering*/
+.site-main {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 3rem 0;
+}
+
+.site-main section {
+    margin-bottom: 4rem;
+}
+
+
+
+/* =========================================
+Startsida
+========================================= */
+/*Hero-sektionen på startsidan*/
+.hero {
+    background-image: linear-gradient(rgba(16, 13, 28, 0.65), rgba(16, 13, 28, 0.65)),
+        url("../images/general/butiken.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    padding: 5rem 3rem;
+    margin-bottom: 4rem;
+    text-align: center;
+    border: 1px solid var(--color-purple);
+    border-radius: 12px;
+}
+
+.hero h1 {
+    font-size: 3rem;
+    color: var(--color-text);
+    margin-bottom: 1rem;
+}
+
+.hero p {
+    font-size: 1.2rem;
+    max-width: 650px;
+    margin: 0 auto 2rem;
+}
+
+
+/*Introduktionssektion på startsidan*/
+.intro-section {
+    max-width: 850px;
+    margin: 0 auto 4rem;
+    text-align: center;
+}
+
+/*Rubriken i introduktionssektionen*/
+.intro-section h2 {
+    color: var(--color-purple);
+    margin-bottom: 1rem;
+}
+
+/*Texten i introduktionssektionen*/
+.intro-section p {
+    margin-bottom: 1.5rem;
+}
+
+
+
+/* =========================================
+Produktkort
+========================================= */
+
+/*Produktsektionen på startsidan*/
+.featured-products {
+    margin-bottom: 4rem;
+}
+
+/*Rubriker i produktsektionen*/
+.featured-products h2,
+.product-category h2 {
+    color: var(--color-purple);
+    margin-bottom: 1rem;
+}
+
+.featured-products>p {
+    margin-bottom: 2rem;
+}
+
+/*Layout för produktkorten*/
+.product-list {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 2rem;
+    margin-bottom: 2rem;
+}
+
+/*Utseende för varje produktkort*/
+.product-card {
+    background-color: var(--color-surface);
+    border: 1px solid #49345F;
+    border-radius: 10px;
+    padding: 1.5rem;
+    transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
+}
+
+/*Hovereffekt*/
+.product-card:hover {
+    transform: translateY(-5px);
+    border-color: var(--color-pink);
+}
+
+/*Bilder i produktkorten*/
+.product-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 6px;
+    margin-bottom: 1rem;
+}
+
+/*Produktnamn*/
+.product-card h3 {
+    color: var(--color-text);
+    margin-bottom: 0.5rem;
+}
+
+
+/* =========================================
+Nyheter
+========================================= */
+
+/*Nyhetssektionen på startsidan*/
+.latest-news {
+    margin-bottom: 4rem;
+}
+
+/*Rubrik för nyhetssektionen*/
+.latest-news h2 {
+    color: var(--color-purple);
+    margin-bottom: 1.5rem;
+}
+
+/*Layout för nyhetskorten*/
+.news-list {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 2rem;
+    margin-bottom: 2rem;
+}
+
+/*Utseende för varje nyhetskort*/
+.news-card {
+    background-color: var(--color-surface);
+    border: 1px solid #49345F;
+    border-radius: 10px;
+    padding: 1.5rem;
+}
+
+/*Bilder*/
+.news-card img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 6px;
+    margin-bottom: 1rem;
+}
+
+/*Datum*/
+.news-date {
+    color: var(--color-cyan);
+    font-size: 0.9rem;
+}
+
+/*Rubriker*/
+.news-card h3 {
+    color: var(--color-text);
+    margin-bottom: 0.5rem;
+}
+
+/*Länkar i nyhetskorten*/
+.news-card a {
+    color: var(--color-cyan);
+    font-weight: bold;
+}
+
+/*Hovereffekt*/
+.news-card a:hover {
+    color: var(--color-pink);
+}
+
+
+
+/* ================================
+   Undersidor
+=============================== */
+
+/*Grundläggande utseende för sidornas intro*/
+.page-intro {
+    text-align: center;
+    max-width: 800px;
+    margin: 0 auto 3rem;
+}
+
+.page-intro h1 {
+    color: var(--color-purple);
+    margin-bottom: 1rem;
+}
+
+.page-intro p {
+    font-size: 1.1rem;
+}
+
+
+
+/* =================================
+  Nyhetssida
+====================================== */
+
+/*Container för nyheter*/
+.news-articles {
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+}
+
+/*Enskild nyhet*/
+.news-article {
+    background-color: var(--color-surface);
+    border: 1px solid #49345F;
+    border-radius: 10px;
+    padding: 2rem;
+}
+
+/*Bild i nyhet*/
+.news-article img {
+    width: 100%;
+    max-height: 350px;
+    object-fit: cover;
+    border-radius: 6px;
+    margin-bottom: 1.5rem;
+}
+
+/*Datum för nyhet*/
+.news-article time {
+    color: var(--color-cyan);
+    font-size: 0.9rem;
+}
+
+/*Rubrik*/
+.news-article h2 {
+    color: var(--color-purple);
+    margin: 0.5rem 0 1rem;
+}
+
+.news-article p {
+    margin-bottom: 1rem;
+}
+
+
+
+/* ===================================
+   Om oss - Sida
+========================================= */
+
+
+/*Sektion om företaget*/
+.about-story {
+    display: flex;
+    align-items: center;
+    gap: 2rem;
+    margin-bottom: 3rem;
+}
+
+/*Textdelen av about-story*/
+.about-content {
+    flex: 1;
+}
+
+/*Bild i about-story*/
+.about-story img {
+    width: 45%;
+    max-height: 350px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+/*Rubriker*/
+.about-content h2,
+.about-concept h2,
+.staff-section h2 {
+    color: var(--color-purple);
+    margin-bottom: 1rem;
+}
+
+/*Företagskonceptet*/
+.about-concept {
+    margin-bottom: 3rem;
+}
+
+/*Grid för personallista*/
+.staff-list {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 2rem;
+    margin-top: 2rem;
+}
+
+/*Cards för personal*/
+.staff-card {
+    background-color: var(--color-surface);
+    border: 1px solid #49345F;
+    border-radius: 10px;
+    padding: 1.5rem;
+    text-align: center;
+}
+
+/*Bilder på personalen*/
+.staff-card img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 6px;
+    margin-bottom: 1rem;
+}
+
+/*Namn på personalen*/
+.staff-card h3 {
+    color: var(--color-text);
+    margin-bottom: 0.5rem;
+}
+
+/*Personalens roll*/
+.staff-role {
+    color: var(--color-cyan);
+    font-size: 0.9rem;
+    font-weight: bold;
+}
+
+
+/* ===============================
+   Kontaktsida
+================================== */
+
+/*Layout för kontaktinformation och formulär*/
+.contact-section {
+    display: grid;
+    grid-template-columns: 1fr 1.3fr;
+    gap: 2rem;
+    align-items: start;
+}
+
+/*Kontaktinformation och formulär*/
+.contact-info,
+.contact-form-container {
+    background-color: var(--color-surface);
+    border: 1px solid #49345F;
+    border-radius: 10px;
+    padding: 2rem;
+}
+
+/*Rubriker i kontaktsektionen*/
+.contact-info h2,
+.contact-form-container h2 {
+    color: var(--color-purple);
+    margin-bottom: 1.5rem;
+}
+
+.contact-details h3,
+.opening-hours h3 {
+    color: var(--color-cyan);
+    margin-bottom: 0.3rem;
+}
+
+/*Öppettider*/
+.opening-hours {
+    margin-top: 2rem;
+}
+
+.opening-hours ul {
+    padding-left: 1.2rem;
+    color: var(--color-text-secondary);
+}
+
+
+
+/*Formulärets grupperingar*/
+.form-group {
+    margin-bottom: 1.5rem;
+}
+
+/*Labels över fälten */
+.form-group label {
+    display: block;
+    color: var(--color-text);
+    font-weight: bold;
+    margin-bottom: 0.5rem;
+}
+
+/*Textfält och meddelanderuta*/
+.form-group input,
+.form-group textarea {
+    width: 100%;
+    padding: 0.9rem;
+    background-color: var(--color-background);
+    border: 1px solid #49345F;
+    border-radius: 6px;
+    color: var(--color-text);
+    font-family: inherit;
+    font-size: 1rem;
+}
+
+/*Fokusmarkering*/
+.form-group input:focus,
+.form-group textarea:focus {
+    outline: none;
+    border-color: var(--color-purple);
+}
+
+/*Knapp för att skicka*/
+.contact-form button {
+    border: none;
+    cursor: pointer;
+    font-size: 1rem;
+}
+
+
+/* =========================================
+Responsiv design
+========================================= */
+
+/* Anpassningar för  tablet och mindre skärmar */
+@media (max-width: 768px) {
+
+    /*HEADER OCH NAV*/
+    /*Staplar logotyp och navigering (GÖR GÄRNA HAMBURGER SEN*/
+    .site-header {
+        flex-direction: column;
+        gap: 1.5rem;
+    }
+
+    /*Minskar avståndet mellan länkarna*/
+    .site-nav ul {
+        gap: 1.2rem;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    /*HERO*/
+    /* Anpassar hero-sektionen */
+    .hero {
+        padding: 4rem 2rem;
+    }
+
+    .hero h1 {
+        font-size: 2.3rem;
+    }
+
+    .hero p {
+        font-size: 1.1rem;
+    }
+
+    /*PRODUKTKORT*/
+    .product-list {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    /*NYHETER*/
+    .news-list {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    /*OM OSS*/
+    .about-story {
+        flex-direction: column;
+    }
+
+    .about-story img {
+        width: 100%;
+    }
+
+    .staff-list {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    /*KONTAKT OCH FORMULÄR*/
+    .contact-section {
+        grid-template-columns: 1fr;
+    }
+
+    .contact-form button {
+        width: 100%;
+    }
+}
+
+
+/*Anpassningar för mindre mobilskärmar*/
+@media (max-width: 480px) {
+
+    /*HERO*/
+
+    .hero {
+        padding: 3rem 1rem;
+    }
+
+    .hero h1 {
+        font-size: 1.8rem;
+    }
+
+    .hero p {
+        font-size: 1rem;
+    }
+
+    /*PRODUKTKORT*/
+    .product-list {
+        grid-template-columns: 1fr;
+    }
+
+    /*NYHETER*/
+    .news-list {
+        grid-template-columns: 1fr;
+    }
+
+    /*OM OSS*/
+    .staff-list {
+        grid-template-columns: 1fr;
+    }
+
+    /*KONTAKT OCH FORMULÄR*/
+    .contact-info,
+    .contact-form-container {
+        padding: 1.2rem;
+    }
+}
