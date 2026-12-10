@@ -99,3 +99,38 @@ function retroverse_enqueue_scripts() {
 
 //Kopplar funktionen till wp_enqueue_scripts som då laddar Javascript-filen när WordPress förbereder sidans skript
 add_action('wp_enqueue_scripts', 'retroverse_enqueue_scripts');
+
+
+// SIDOPANEL OCH WIDGETS
+
+//Registrerar ett widgetområde för sidopanel
+function retroverse_widgets_init() {
+
+    //Skapar en widgetplats som kan fyllas med innehåll i admingränssnitt
+    register_sidebar(array(
+
+        //Namn på sidopanel som visas i adminpanel
+        'name' => __('Sidopanel', 'retroverse'),
+
+        //Unikt id som används för att koppla widgetområdet till temat
+        'id' => 'sidebar-1',
+
+        //Beskrivning av vad widgetområdet används till
+        'description' => __('Widgets som visas i sidopanelen.', 'retroverse'),
+
+        //HTML som läggs före varje widget
+        'before_widget' => '<section id="%1$s" class="widget %2$s">',
+
+        //HTML som avslutar varje widget
+        'after_widget' => '</section>',
+
+        //HTML som läggs före widgetens rubrik
+        'before_title' => '<h2 class="widget-title">',
+
+        //HTML som avslutar widgetens rubrik
+        'after_title' => '</h2>'
+    ));
+}
+
+//Kopplar funktionen till widgets_init. då registreras widgetområdet när wordpress laddar widgets
+add_action('widgets_init', 'retroverse_widgets_init');
