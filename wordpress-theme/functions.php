@@ -27,10 +27,10 @@ function retroverse_setup()
     register_nav_menus(array(
 
         //Huvudmenyn visas i webbplatsens header
-        'main-menu' => 'Huvudmeny',
+        'main-menu' => __('Huvudmeny', 'retroverse'),
 
         //Footermenyn visas längst ned på webbplatsen. (bara 1 länk hittils som planeras för sida om AI)
-        'footer-menu' => 'Sidfotsmeny'
+        'footer-menu' => __('Sidfotsmeny', 'retroverse')
 
     ));
 
