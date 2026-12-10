@@ -399,6 +399,67 @@ Nyheter
 
 
 
+/*ENSKILT NYHETSINLÄGG*/
+
+/*Container för hela nyhetsartikeln*/
+.single-news {
+    max-width: 850px;
+    margin: 0 auto;
+    text-align: left;
+}
+
+/*Huvudrubrik*/
+.single-news h1 {
+    color: var(--color-pink);
+    margin-bottom: 0.5rem;
+    text-align: left;
+}
+
+/*Stycken i nyhetsinlägget*/
+.single-news-content p {
+    max-width: 65ch;
+    margin-left: 0;
+    margin-right: 0;
+}
+
+/*Publiceringsdatum*/
+.single-news .news-date {
+    color: var(--color-text-secondary);
+    font-size: 0.9rem;
+    margin-bottom: 2rem;
+    margin-left: 0;
+    margin-right: 0;
+    text-align: left;
+}
+
+/*Featured image*/
+.single-news img {
+    width: 100%;
+    height: auto;
+    display: block;
+    border-radius: 8px;
+    margin-bottom: 2rem;
+}
+
+/*Nyhetens innehåll*/
+.single-news-content {
+    color: var(--color-text);
+    line-height: 1.8;
+    margin-bottom: 2rem;
+    text-align: left;
+
+}
+
+/*Länk tillbaka till nyhetssida*/
+.single-news .text-link {
+    display: inline-block;
+    margin-top: 1rem;
+    text-align: left;
+}
+
+
+
+
 /* ================================
    Undersidor
 =============================== */
