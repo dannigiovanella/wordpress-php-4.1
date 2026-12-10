@@ -652,15 +652,23 @@ Nyheter
    Kontaktsida
 ================================== */
 
-/*Layout för kontaktinformation och formulär*/
-.contact-section {
-    display: grid;
-    grid-template-columns: 1fr 1.3fr;
-    gap: 2rem;
-    align-items: start;
+/*Kontaktinformation och formulär*/
+.contact-info {
+    background-color: var(--color-surface);
+    border: 1px solid #49345F;
+    border-radius: 10px;
+    padding: 2rem;
+    box-sizing: border-box;
+    height: 100%;
+    text-align: left;
 }
 
-/*Kontaktinformation och formulär*/
+.contact-info p {
+    margin-left: 0;
+    margin-right: 0;
+    text-align: left;
+}
+
 .contact-info,
 .contact-form-container {
     background-color: var(--color-surface);
@@ -674,6 +682,11 @@ Nyheter
 .contact-form-container h2 {
     color: var(--color-purple);
     margin-bottom: 1.5rem;
+}
+
+/*Vänsterställer listor med öppettide*/
+.contact-info ul {
+    text-align: left;
 }
 
 .contact-details h3,
@@ -692,15 +705,36 @@ Nyheter
     color: var(--color-text-secondary);
 }
 
+/*Kontaktsidans högra kolumn (formulär) */
+.contact-form-container {
+    background-color: var(--color-surface);
+    border: 1px solid #49345F;
+    border-radius: 10px;
+    padding: 2rem;
+    box-sizing: border-box;
+    height: 100%;
+}
 
-
-/*Formulärets grupperingar*/
-.form-group {
+/*Rubrik ovanför kontaktformuläret*/
+.contact-form-container h2 {
+    color: var(--color-purple);
     margin-bottom: 1.5rem;
 }
 
-/*Labels över fälten */
-.form-group label {
+/* Formuläret ska använda hela kolumnens bredd */
+.contact-form-container .wpforms-container {
+    width: 100%;
+    max-width: 100%;
+    margin: 0;
+}
+
+
+/* ===============================
+Kontaktformulär - WPForms
+=================================== */
+
+/*Labels*/
+.wpforms-container .wpforms-form .wpforms-field-label {
     display: block;
     color: var(--color-text);
     font-weight: bold;
@@ -708,30 +742,45 @@ Nyheter
 }
 
 /*Textfält och meddelanderuta*/
-.form-group input,
-.form-group textarea {
+.wpforms-container .wpforms-form .wpforms-field input[type="text"],
+.wpforms-container .wpforms-form .wpforms-field input[type="email"],
+.wpforms-container .wpforms-form .wpforms-field textarea {
     width: 100%;
     padding: 0.9rem;
-    background-color: var(--color-background);
+    background-color: #F4F0FA;
     border: 1px solid #49345F;
     border-radius: 6px;
-    color: var(--color-text);
+    color: #211633;
     font-family: inherit;
     font-size: 1rem;
+    box-sizing: border-box;
+    border: 1px solid #8C7899;
 }
 
-/*Fokusmarkering*/
-.form-group input:focus,
-.form-group textarea:focus {
-    outline: none;
-    border-color: var(--color-purple);
-}
-
-/*Knapp för att skicka*/
-.contact-form button {
+/*Knapp för att skicka kontaktformuläret */
+/* Knapp för att skicka kontaktformuläret */
+.wpforms-container .wpforms-form button.wpforms-submit {
+    background: #A855F7 !important;
+    background-color: #A855F7 !important;
+    color: #FFFFFF;
+    opacity: 1;
+    filter: none;
     border: none;
-    cursor: pointer;
+    border-radius: 6px;
+    padding: 0.9rem 1.5rem;
+    width: 100%;
     font-size: 1rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+/*Hovereffekt på knappen*/
+.wpforms-container .wpforms-form button.wpforms-submit:hover {
+    background: #EC4899 !important;
+    background-color: #EC4899 !important;
+    color: #FFFFFF;
+    opacity: 1;
 }
 
 
@@ -798,8 +847,9 @@ Responsiv design
         grid-template-columns: 1fr;
     }
 
-    .contact-form button {
-        width: 100%;
+    /*Bredd*/
+    .wpforms-container {
+        max-width: 100%;
     }
 
     /*FOOTER*/
