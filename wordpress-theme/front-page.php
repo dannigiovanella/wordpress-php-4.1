@@ -85,7 +85,7 @@ get_header();
 
             <?php
             //Hämtar de två senaste nyhetsinläggen
-            //WP_Query används för att hämta en särskild grupp inlägg
+            //WP_Query används som fråga för att hämta inlägg
             //Sparar resultatet i variabeln $news_query
             $news_query = new WP_Query(array(
 
@@ -154,7 +154,7 @@ get_header();
 
                 //ÅTERSTÄLL WORDPRESS INLÄGGSINFORMATION
                 
-                // Eftersom separat fråga använts  återställes informationen om inlägget efter loop
+                // Eftersom separat fråga använts  återställs informationen om inlägget efter loop
                 wp_reset_postdata();
 
                 ?>
