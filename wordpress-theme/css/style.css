@@ -674,7 +674,13 @@ Nyheter
 ================================== */
 
 /*Kontaktinformation och formulär*/
-.contact-info {
+.contact-section {
+    gap: 2rem;
+}
+
+/*Gemensam styling för båda korten*/
+.contact-info,
+.contact-form-container {
     background-color: var(--color-surface);
     border: 1px solid #49345F;
     border-radius: 10px;
@@ -684,19 +690,17 @@ Nyheter
     text-align: left;
 }
 
+/*Kontaktinformation*/
+.contact-info {
+    text-align: left;
+}
+
 .contact-info p {
     margin-left: 0;
     margin-right: 0;
     text-align: left;
 }
 
-.contact-info,
-.contact-form-container {
-    background-color: var(--color-surface);
-    border: 1px solid #49345F;
-    border-radius: 10px;
-    padding: 2rem;
-}
 
 /*Rubriker i kontaktsektionen*/
 .contact-info h2,
@@ -726,70 +730,54 @@ Nyheter
     color: var(--color-text-secondary);
 }
 
-/*Kontaktsidans högra kolumn (formulär) */
-.contact-form-container {
-    background-color: var(--color-surface);
-    border: 1px solid #49345F;
-    border-radius: 10px;
-    padding: 2rem;
-    box-sizing: border-box;
-    height: 100%;
-}
-
-/*Rubrik ovanför kontaktformuläret*/
-.contact-form-container h2 {
-    color: var(--color-purple);
-    margin-bottom: 1.5rem;
-}
-
-/* Formuläret ska använda hela kolumnens bredd */
-.contact-form-container .wpforms-container {
-    width: 100%;
-    max-width: 100%;
-    margin: 0;
-}
-
 
 /* ===============================
-Kontaktformulär - WPForms
+Kontaktformulär - Forminator Plugin
 =================================== */
 
-/*Labels*/
-.wpforms-container .wpforms-form .wpforms-field-label {
+/*Formulärets bredd*/
+.forminator-ui {
+    width: 100%;
+    max-width: 100%;
+}
+
+/*Avstånd mellan formulärfälten*/
+.forminator-ui .forminator-row {
+    margin-bottom: 16px;
+}
+
+/*Labels ovanför formulärfälten*/
+.forminator-ui .forminator-label {
     display: block;
-    color: var(--color-text);
+    color: var(--color-text) !important;
+    font-family: inherit;
     font-weight: bold;
     margin-bottom: 0.5rem;
 }
 
-/*Textfält och meddelanderuta*/
-.wpforms-container .wpforms-form .wpforms-field input[type="text"],
-.wpforms-container .wpforms-form .wpforms-field input[type="email"],
-.wpforms-container .wpforms-form .wpforms-field textarea {
+/*Textfält och meddelandefält*/
+.forminator-ui .forminator-input,
+.forminator-ui .forminator-textarea {
     width: 100%;
     padding: 0.9rem;
     background-color: #F4F0FA;
-    border: 1px solid #49345F;
+    border: 1px solid #8C7899;
     border-radius: 6px;
     color: #211633;
     font-family: inherit;
     font-size: 1rem;
     box-sizing: border-box;
-    border: 1px solid #8C7899;
 }
 
-/*Knapp för att skicka kontaktformuläret */
-/* Knapp för att skicka kontaktformuläret */
-.wpforms-container .wpforms-form button.wpforms-submit {
-    background: #A855F7 !important;
-    background-color: #A855F7 !important;
-    color: #FFFFFF;
-    opacity: 1;
-    filter: none;
-    border: none;
-    border-radius: 6px;
-    padding: 0.9rem 1.5rem;
-    width: 100%;
+/*Skicka-knappen*/
+.forminator-ui .forminator-button-submit {
+    background-color: var(--color-purple) !important;
+    color: #FFFFFF !important;
+    border: none !important;
+    border-radius: 6px !important;
+    padding: 0.9rem 1.5rem !important;
+    width: 100% !important;
+    font-family: inherit;
     font-size: 1rem;
     font-weight: bold;
     cursor: pointer;
@@ -797,11 +785,9 @@ Kontaktformulär - WPForms
 }
 
 /*Hovereffekt på knappen*/
-.wpforms-container .wpforms-form button.wpforms-submit:hover {
-    background: #EC4899 !important;
-    background-color: #EC4899 !important;
-    color: #FFFFFF;
-    opacity: 1;
+.forminator-ui .forminator-button-submit:hover {
+    background-color: var(--color-pink) !important;
+    color: #FFFFFF !important;
 }
 
 
@@ -813,7 +799,7 @@ Responsiv design
 @media (max-width: 1200px) {
 
     /*Lägger bilden under texten*/
-    .about-story > .wp-block-group__inner-container {
+    .about-story>.wp-block-group__inner-container {
         flex-direction: column;
         align-items: stretch;
     }
