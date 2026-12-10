@@ -163,11 +163,27 @@ Footer
 
 /*Footerns grundläggande stylng*/
 .site-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 2rem;
     background-color: var(--color-surface);
     border-top: 1px solid var(--color-purple);
     padding: 2rem 5%;
     margin-top: 4rem;
     text-align: center;
+}
+
+/*Menyn i footern */
+.site-footer ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+/*Avstånd mellan länkarna*/
+.site-footer li {
+    margin-bottom: 0.5rem;
 }
 
 /*Texten i footern*/
@@ -682,7 +698,14 @@ Responsiv design
     .contact-form button {
         width: 100%;
     }
+
+    /*FOOTER*/
+    .site-footer {
+    flex-direction: column;
+    align-items: center;
 }
+}
+
 
 
 /*Anpassningar för mindre mobilskärmar*/
