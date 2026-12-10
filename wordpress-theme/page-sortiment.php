@@ -109,7 +109,7 @@ get_header();
     <!--Sektion för konsoler-->
     <section class="featured-products">
 
-        <h2>Klassiska spel</h2>
+        <h2>Konsoler</h2>
 
         <?php
         //skapar fråga till WordPress med  WP_Query.
@@ -196,6 +196,7 @@ get_header();
         </div>
 
 
+        </section>
 </main>
 
 <?php
