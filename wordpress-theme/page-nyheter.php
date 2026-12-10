@@ -25,6 +25,7 @@ get_header();
         //post per page visar att alla matchande inlägg ska hämtas
         $news_query = new WP_Query(array(
             'post_type' => 'post',
+            'category_name' => 'nyheter',
             'posts_per_page' => -1
         ));
         ?>

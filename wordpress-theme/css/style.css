@@ -554,12 +554,33 @@ Nyheter
     flex: 1;
 }
 
-/*Bild i about-story*/
-.about-story img {
-    width: 45%;
+/*Textdelen får lite mer utrymme*/
+.about-story .about-content {
+    flex: 1 1 55%;
+    min-width: 0;
+}
+
+/*Bilden får resten utrymme */
+.about-story figure {
+    flex: 1 1 45%;
+    min-width: 0;
+    margin: 0;
+}
+
+/*Bilden fyller ut sin del*/
+.about-story figure img {
+    width: 100%;
+    height: auto;
     max-height: 350px;
     object-fit: cover;
     border-radius: 10px;
+}
+
+/*Layout för innehållet i WordPress-gruppen*/
+.about-story>.wp-block-group__inner-container {
+    display: flex;
+    align-items: center;
+    gap: 2rem;
 }
 
 /*Rubriker*/
@@ -787,6 +808,22 @@ Kontaktformulär - WPForms
 /* =========================================
 Responsiv design
 ========================================= */
+
+/*Anpassar Om oss-layouten för lite tablet*/
+@media (max-width: 1200px) {
+
+    /*Lägger bilden under texten*/
+    .about-story > .wp-block-group__inner-container {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    /*Bilden får hela bredden*/
+    .about-story figure {
+        width: 100%;
+        flex: 1 1 auto;
+    }
+}
 
 /* Anpassningar för  tablet och mindre skärmar */
 @media (max-width: 768px) {
