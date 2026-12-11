@@ -630,6 +630,59 @@ Nyheter
 
 
 /* =========================================
+Sida för AI-användning
+========================================= */
+
+/*Sektioner*/
+.ai-section {
+    text-align: left;
+    margin-bottom: 3rem;
+}
+
+/*Rubriker*/
+.ai-section h2,
+.ai-list h2 {
+    color: var(--color-purple);
+    text-align: left;
+    margin-bottom: 1rem;
+}
+
+/*Brödtext*/
+.ai-section p {
+    text-align: left;
+    margin-left: 0;
+    margin-right: 0;
+}
+
+/*Lista över AI-verktyg*/
+.ai-list {
+    max-width: 800px;
+    margin: 0 0 3rem;
+    text-align: left;
+}
+
+.ai-list ul {
+    padding-left: 1.5rem;
+    color: var(--color-text-secondary);
+}
+
+.ai-list li {
+    margin-bottom: 0.8rem;
+    line-height: 1.6;
+}
+
+
+.ai-list ul {
+    padding-left: 1.5rem;
+    color: var(--color-text-secondary);
+}
+
+.ai-list li {
+    margin-bottom: 0.8rem;
+    line-height: 1.6;
+}
+
+/* =========================================
 Responsiv design
 ========================================= */
 
