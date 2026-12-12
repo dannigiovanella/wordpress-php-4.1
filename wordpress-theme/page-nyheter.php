@@ -11,8 +11,9 @@ get_header();
     <!--Rubrik och introduktion till nyhetssidan-->
     <section class="page-intro">
         <h1>Nyheter</h1>
-        <p>Håll dig uppdaterad om vad som händer hos Retroverse. Här hittar du nyheter, kommande evenemang och
-            uppdateringar från butiken.</p>
+        <p>Nyheter om retrospel och klassisk spelkultur hittar du hos Retroverse. Här håller du dig uppdaterad om
+            kommande evenemang, uppdateringar från butiken och annat som händer i vår spelvärld. Här hittar du kommande
+            evenemang, uppdateringar från butiken och annat som händer i vår spelvärld.</p>
     </section>
 
     <!--Lista med publicerade nyhetsinlägg-->

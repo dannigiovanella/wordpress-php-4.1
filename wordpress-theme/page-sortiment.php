@@ -8,7 +8,16 @@ get_header();
 <!--Huvudinnehållet för sortimentssida-->
 <main class="site-main">
 
-    <h1>Vårt sortiment</h1>
+    <section class="page-intro">
+        <h1>Vårt sortiment</h1>
+
+        <!--introduktion till sortimentet-->
+        <p>
+            Utforska vårt sortiment av klassiska retrospel och spelkonsoler.
+            Här hittar du spel och konsoler från flera generationer, med något
+            för både nostalgiska spelare och nya entusiaster.
+        </p>
+    </section>
 
 
     <!--KLASSISKA SPEL-->
@@ -196,7 +205,7 @@ get_header();
         </div>
 
 
-        </section>
+    </section>
 </main>
 
 <?php

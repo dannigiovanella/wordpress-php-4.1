@@ -49,6 +49,7 @@ h2 {
     font-size: 2rem;
 }
 
+
 /*Brödtext*/
 p {
     color: var(--color-text-secondary);
@@ -229,6 +230,16 @@ Huvudinnehållets grundlayout
 
 .site-main section {
     margin-bottom: 4rem;
+}
+
+/*Huvudrubriker på undersidor*/
+.site-main h1 {
+    color: var(--color-purple);
+}
+
+/*Centrerar rubriken på vanliga undersidor*/
+.page-content>h1 {
+    text-align: center;
 }
 
 
@@ -479,15 +490,27 @@ Nyheter
     margin: 0 auto 3rem;
 }
 
+
 .page-intro h1 {
     color: var(--color-purple);
     margin-bottom: 1rem;
+}
+
+/*Färg på vissa H"*/
+.page-content h2 {
+    color: var(--color-purple);
 }
 
 .page-intro p {
     font-size: 1.1rem;
 }
 
+/*Vänsterställer brödtext utanför introtexten (HITTA ANNAN LÖSNING?)*/
+.page-content>p:not(.page-intro) {
+    margin-left: 0;
+    margin-right: 0;
+    text-align: left;
+}
 
 
 /* =================================
